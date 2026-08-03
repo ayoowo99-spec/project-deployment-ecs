@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+screenshots
+report.pdf
+diagram.png
+*.md
+.DS_Store

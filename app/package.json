@@ -1,0 +1,14 @@
+{
+  "name": "ecs-deployment-demo",
+  "version": "1.0.0",
+  "description": "Simple Node.js web app containerised and deployed to AWS ECS behind an ALB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Ayomide Owolabi",
+  "license": "MIT"
+}
