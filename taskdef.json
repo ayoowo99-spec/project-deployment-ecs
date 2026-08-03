@@ -4,11 +4,11 @@
   "networkMode": "bridge",
   "cpu": "256",
   "memory": "512",
-  "executionRoleArn": "arn:aws:iam::<AWS_ACCOUNT_ID>:role/ecsTaskExecutionRole",
+  "executionRoleArn": "arn:aws:iam::121913092503:role/ecsTaskExecutionRole",
   "containerDefinitions": [
     {
       "name": "ecs-demo-app",
-      "image": "<AWS_ACCOUNT_ID>.dkr.ecr.eu-west-2.amazonaws.com/ecs-demo-app:latest",
+      "image": "121913092503.dkr.ecr.eu-west-2.amazonaws.com/ecs-demo-app:latest",
       "essential": true,
       "portMappings": [
         {
